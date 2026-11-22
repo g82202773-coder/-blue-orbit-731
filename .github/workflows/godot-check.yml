@@ -2,7 +2,7 @@ name: Godot 4.7 validation
 
 on:
   push:
-    branches: [main]
+    branches: [main, release/november-2026]
   pull_request:
     branches: [main]
   workflow_dispatch:
